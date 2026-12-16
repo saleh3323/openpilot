@@ -20,6 +20,7 @@ TRANSLATIONS_DIR = UI_DIR.joinpath("translations")
 LANGUAGES_FILE = TRANSLATIONS_DIR.joinpath("languages.json")
 
 FONT_FALLBACK_LANGUAGES = [
+  "ar",
   "th",
   "zh-CHT",
   "zh-CHS",
@@ -29,6 +30,7 @@ FONT_FALLBACK_LANGUAGES = [
 
 # Plural form selectors for supported languages
 PLURAL_SELECTORS = {
+  'ar': lambda n: 0 if n == 1 else 1,
   'en': lambda n: 0 if n == 1 else 1,
   'de': lambda n: 0 if n == 1 else 1,
   'fr': lambda n: 0 if n <= 1 else 1,
