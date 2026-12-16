@@ -1,0 +1,1170 @@
+# Arabic translations for Saleh's sunnypilot UI (pre-shaped for Raylib LTR rendering)
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#: openpilot/system/ui/sunnypilot/widgets/tree_dialog.py
+msgid "Search"
+msgstr "ﺚﺤﺑ"
+
+#: openpilot/system/ui/sunnypilot/widgets/tree_dialog.py
+msgid "Enter search query"
+msgstr "ﺚﺤﺒﻟﺍ ﺔﻤﻠﻛ ﻞﺧﺩﺃ"
+
+#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Pair your GitHub account"
+msgstr "ﻚﺑ ﺹﺎﺨﻟﺍ GitHub ﺏﺎﺴﺣ ﻂﺑﺭﺍ"
+
+#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Early Access: Become a sunnypilot Sponsor"
+msgstr "sunnypilot ـﻟ ﺎﻴﻋﺍﺭ ﻦﻛ :ﺮﻜﺒﻤﻟﺍ ﻝﻮﺻﻮﻟﺍ"
+
+#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Scan the QR code to login to your GitHub account"
+msgstr "ﻚﺑ ﺹﺎﺨﻟﺍ GitHub ﺏﺎﺴﺣ ﻰﻟﺇ ﻝﻮﺧﺪﻟﺍ ﻞﻴﺠﺴﺘﻟ QR ﺰﻣﺭ ﺢﺴﻣﺍ"
+
+#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Follow the prompts to complete the pairing process"
+msgstr "ﻂﺑﺮﻟﺍ ﺔﻴﻠﻤﻋ ﻝﺎﻤﻛﻹ ﺕﺎﻤﻴﻠﻌﺘﻟﺍ ﻊﺒﺗﺍ"
+
+#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Re-enter the \"sunnylink\" panel to verify sponsorship status"
+msgstr "ﺔﻳﺎﻋﺮﻟﺍ ﺔﻟﺎﺣ ﻦﻣ ﻖﻘﺤﺘﻠﻟ \"sunnylink\" ﺔﺣﻮﻟ ﻰﻟﺇ ﺍﺩﺪﺠﻣ ﻞﺧﺩﺍ"
+
+#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "If sponsorship status was not updated, please contact a moderator on the community forum at https://community.sunnypilot.ai"
+msgstr "https://community.sunnypilot.ai ﻰﻠﻋ ﻊﻤﺘﺠﻤﻟﺍ ﻯﺪﺘﻨﻣ ﻲﻓ ﻦﻴﻓﺮﺸﻤﻟﺍ ﺪﺣﺃ ﻊﻣ ﻞﺻﺍﻮﺗ ،ﺔﻳﺎﻋﺮﻟﺍ ﺔﻟﺎﺣ ﺙﺪﺤﺗ ﻢﻟ ﺍﺫﺇ"
+
+#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Scan the QR code to visit sunnyhaibin's GitHub Sponsors page"
+msgstr "GitHub ﻰﻠﻋ sunnyhaibin ﺓﺎﻋﺭ ﺔﺤﻔﺻ ﺓﺭﺎﻳﺰﻟ QR ﺰﻣﺭ ﺢﺴﻣﺍ"
+
+#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Choose your sponsorship tier and confirm your support"
+msgstr "ﻚﻤﻋﺩ ﺪﻛﺃﻭ ﺔﻳﺎﻋﺮﻟﺍ ﻯﻮﺘﺴﻣ ﺮﺘﺧﺍ"
+
+#: openpilot/system/ui/sunnypilot/widgets/sunnylink_pairing_dialog.py
+msgid "Join our Community Forum at https://community.sunnypilot.ai and reach out to a moderator if you have issues"
+msgstr "ﺔﻠﻜﺸﻣ ﻱﺃ ﺖﻬﺟﺍﻭ ﺍﺫﺇ ﻦﻴﻓﺮﺸﻤﻟﺍ ﺪﺣﺃ ﻊﻣ ﻞﺻﺍﻮﺗﻭ https://community.sunnypilot.ai ﻰﻠﻋ ﺎﻨﻌﻤﺘﺠﻣ ﻯﺪﺘﻨﻣ ﻰﻟﺇ ﻢﻀﻧﺍ"
+
+#: openpilot/system/ui/widgets/confirm_dialog.py
+#: openpilot/system/ui/widgets/keyboard.py
+#: openpilot/system/ui/widgets/network.py
+#: openpilot/system/ui/widgets/option_dialog.py
+msgid "Cancel"
+msgstr "ﺀﺎﻐﻟﺇ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Advanced"
+msgstr "ﻡﺪﻘﺘﻣ"
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+#: openpilot/system/ui/widgets/network.py
+msgid "Back"
+msgstr "ﻉﻮﺟﺭ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Enter APN"
+msgstr "APN ﻞﺧﺩﺃ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "leave blank for automatic configuration"
+msgstr "ﻲﺋﺎﻘﻠﺘﻟﺍ ﺩﺍﺪﻋﻺﻟ ﺎﻏﺭﺎﻓ ﻪﻛﺮﺗﺍ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Enter SSID"
+msgstr "SSID ﻞﺧﺩﺃ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Enter new tethering password"
+msgstr "ﻝﺎﺼﺗﻻﺍ ﺔﻄﻘﻨﻟ ﺓﺪﻳﺪﺟ ﺭﻭﺮﻣ ﺔﻤﻠﻛ ﻞﺧﺩﺃ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Enable Tethering"
+msgstr "ﻝﺎﺼﺗﻻﺍ ﺔﻄﻘﻧ ﻞﻴﻌﻔﺗ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "EDIT"
+msgstr "ﻞﻳﺪﻌﺗ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Tethering Password"
+msgstr "ﻝﺎﺼﺗﻻﺍ ﺔﻄﻘﻧ ﺭﻭﺮﻣ ﺔﻤﻠﻛ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Enable Roaming"
+msgstr "ﻝﺍﻮﺠﺘﻟﺍ ﻞﻴﻌﻔﺗ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Cellular Metered"
+msgstr "ﺓﺩﻭﺪﺤﻣ ﺔﻳﻮﻠﺨﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "APN Setting"
+msgstr "APN ﺩﺍﺪﻋﺇ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Wi-Fi Network Metered"
+msgstr "ﺕﺎﻧﺎﻴﺒﻟﺍ ﺓﺩﻭﺪﺤﻣ Wi-Fi ﺔﻜﺒﺷ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Enter password"
+msgstr "ﺭﻭﺮﻤﻟﺍ ﺔﻤﻠﻛ ﻞﺧﺩﺃ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Scanning Wi-Fi networks..."
+msgstr "...Wi-Fi ﺕﺎﻜﺒﺷ ﻦﻋ ﺚﺤﺒﻟﺍ ﺭﺎﺟ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "CONNECTING..."
+msgstr "...ﻝﺎﺼﺗﻻﺍ ﺭﺎﺟ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Forget"
+msgstr "ﻥﺎﻴﺴﻧ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Prevent large data uploads when on a metered cellular connection"
+msgstr "ﺕﺎﻧﺎﻴﺒﻟﺍ ﺩﻭﺪﺤﻣ ﻱﻮﻠﺧ ﻝﺎﺼﺗﺍ ﻡﺍﺪﺨﺘﺳﺍ ﺪﻨﻋ ﺓﺮﻴﺒﻜﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﻊﻓﺭ ﻊﻨﻣ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "default"
+msgstr "ﻲﺿﺍﺮﺘﻓﺍ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "metered"
+msgstr "ﺕﺎﻧﺎﻴﺒﻟﺍ ﺓﺩﻭﺪﺤﻣ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "unmetered"
+msgstr "ﺕﺎﻧﺎﻴﺒﻟﺍ ﺓﺩﻭﺪﺤﻣ ﺮﻴﻏ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Prevent large data uploads when on a metered Wi-Fi connection"
+msgstr "ﺕﺎﻧﺎﻴﺒﻟﺍ ﺩﻭﺪﺤﻣ Wi-Fi ﻝﺎﺼﺗﺍ ﻡﺍﺪﺨﺘﺳﺍ ﺪﻨﻋ ﺓﺮﻴﺒﻜﻟﺍ ﺕﺎﻧﺎﻴﺒﻟﺍ ﻊﻓﺭ ﻊﻨﻣ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "IP Address"
+msgstr "IP ﻥﺍﻮﻨﻋ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Hidden Network"
+msgstr "ﺔﻴﻔﺨﻣ ﺔﻜﺒﺷ"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+#: openpilot/system/ui/widgets/network.py
+msgid "CONNECT"
+msgstr "ﻝﺎﺼﺗﺍ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Wrong password"
+msgstr "ﺔﺤﻴﺤﺻ ﺮﻴﻏ ﺭﻭﺮﻤﻟﺍ ﺔﻤﻠﻛ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "FORGETTING..."
+msgstr "...ﻥﺎﻴﺴﻨﻟﺍ ﺭﺎﺟ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "for \"{}\""
+msgstr "\"{}\" ـﻟ"
+
+#: openpilot/system/ui/widgets/network.py
+msgid "Forget Wi-Fi Network \"{}\"?"
+msgstr "؟\"{}\" ﻱﺎﻓ ﻱﺍﻮﻟﺍ ﺔﻜﺒﺷ ﻥﺎﻴﺴﻧ"
+
+#: openpilot/system/ui/widgets/list_view.py
+msgid "Error"
+msgstr "ﺄﻄﺧ"
+
+#: openpilot/system/ui/widgets/confirm_dialog.py
+#: openpilot/system/ui/widgets/html_render.py
+msgid "OK"
+msgstr "OK"
+
+#: openpilot/system/ui/widgets/option_dialog.py
+msgid "Select"
+msgstr "ﺭﺎﻴﺘﺧﺍ"
+
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "LOADING"
+msgstr "ﻞﻴﻤﺤﺘﻟﺍ ﺭﺎﺟ"
+
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "ADD"
+msgstr "ﺔﻓﺎﺿﺇ"
+
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "REMOVE"
+msgstr "ﺔﻟﺍﺯﺇ"
+
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "Request timed out"
+msgstr "ﺐﻠﻄﻟﺍ ﺔﻠﻬﻣ ﺖﻬﺘﻧﺍ"
+
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "Enter your GitHub username"
+msgstr "ﻚﺑ ﺹﺎﺨﻟﺍ GitHub ﻡﺪﺨﺘﺴﻣ ﻢﺳﺍ ﻞﺧﺩﺃ"
+
+#: openpilot/selfdrive/ui/widgets/ssh_key.py
+msgid "No SSH keys found for user '{}'"
+msgstr "'{}' ﻡﺪﺨﺘﺴﻤﻠﻟ SSH ﺢﻴﺗﺎﻔﻣ ﺪﺟﻮﺗ ﻻ"
+
+#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
+msgid "Close"
+msgstr "ﻕﻼﻏﺇ"
+
+#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
+msgid "Snooze Update"
+msgstr "ﺚﻳﺪﺤﺘﻟﺍ ﻞﻴﺟﺄﺗ"
+
+#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
+msgid "Acknowledge Excessive Actuation"
+msgstr "ﻁﺮﻔﻤﻟﺍ ﻞﻴﻐﺸﺘﻟﺎﺑ ﺭﺍﺮﻗﻹﺍ"
+
+#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
+msgid "Reboot and Update"
+msgstr "ﺚﻳﺪﺤﺘﻟﺍﻭ ﻞﻴﻐﺸﺘﻟﺍ ﺓﺩﺎﻋﺇ"
+
+#: openpilot/selfdrive/ui/widgets/offroad_alerts.py
+msgid "No release notes available."
+msgstr ".ﺔﺣﺎﺘﻣ ﺭﺍﺪﺻﺇ ﺕﺎﻈﺣﻼﻣ ﺪﺟﻮﺗ ﻻ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Pair your device with comma connect (connect.comma.ai) and claim your comma prime offer."
+msgstr ".ﻚﺑ ﺹﺎﺨﻟﺍ comma prime ﺽﺮﻋ ﻰﻠﻋ ﻞﺼﺣﺍﻭ connect.comma.ai ﺮﺒﻋ comma connect ﻊﻣ ﻙﺯﺎﻬﺟ ﻂﺑﺭﺍ"
+
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Maximize your training data uploads to improve openpilot's driving models."
+msgstr ".openpilot ﺓﺩﺎﻴﻗ ﺝﺫﺎﻤﻧ ﻦﻴﺴﺤﺘﻟ ﺐﻳﺭﺪﺘﻟﺍ ﺕﺎﻧﺎﻴﺑ ﻦﻣ ﺭﺪﻗ ﺮﺒﻛﺃ ﻊﻓﺭﺍ"
+
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Finish Setup"
+msgstr "ﺩﺍﺪﻋﻹﺍ ﺀﺎﻬﻧﺇ"
+
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Pair device"
+msgstr "ﺯﺎﻬﺠﻟﺍ ﻂﺑﺭ"
+
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Open"
+msgstr "ﺢﺘﻓ"
+
+#: openpilot/selfdrive/ui/layouts/settings/firehose.py
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Firehose Mode"
+msgstr "Firehose ﻊﺿﻭ"
+
+#: openpilot/selfdrive/ui/widgets/setup.py
+msgid "Please connect to Wi-Fi to complete initial pairing"
+msgstr "ﻲﻟﻭﻷﺍ ﻂﺑﺮﻟﺍ ﻝﺎﻤﻛﻹ Wi-Fi ﺔﻜﺒﺸﺑ ﻞﺼﺗﺍ"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "Upgrade Now"
+msgstr "ﻥﻵﺍ ﻕﺭ"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "PRIME FEATURES:"
+msgstr ":PRIME ﺎﻳﺍﺰﻣ"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "Remote access"
+msgstr "ﺪﻌﺑ ﻦﻋ ﻝﻮﺻﻮﻟﺍ"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "24/7 LTE connectivity"
+msgstr "ﺔﻋﺎﺴﻟﺍ ﺭﺍﺪﻣ ﻰﻠﻋ LTE ﻝﺎﺼﺗﺍ"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "1 year of drive storage"
+msgstr "ﺕﻼﺣﺮﻟﺍ ﻦﻳﺰﺨﺗ ﻦﻣ ﺓﺪﺣﺍﻭ ﺔﻨﺳ"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "Remote snapshots"
+msgstr "ﺪﻌﺑ ﻦﻋ ﺕﺎﻄﻘﻟ"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "✓ SUBSCRIBED"
+msgstr "ﻙﺮﺘﺸﻣ ✓"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "comma prime"
+msgstr "comma prime"
+
+#: openpilot/selfdrive/ui/widgets/prime.py
+msgid "Become a comma prime member at connect.comma.ai"
+msgstr "connect.comma.ai ﺮﺒﻋ comma prime ﻲﻓ ﻙﺮﺘﺷﺍ"
+
+#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
+msgid "Pair your device to your comma account"
+msgstr "ﻚﺑ ﺹﺎﺨﻟﺍ comma ﺏﺎﺴﺤﺑ ﻙﺯﺎﻬﺟ ﻂﺑﺭﺍ"
+
+#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
+msgid "Go to https://connect.comma.ai on your phone"
+msgstr "ﻚﻟﺍﻮﺟ ﻰﻠﻋ https://connect.comma.ai ﻰﻟﺇ ﺐﻫﺫﺍ"
+
+#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
+msgid "Click \"add new device\" and scan the QR code on the right"
+msgstr "ﻦﻴﻤﻴﻟﺍ ﻰﻠﻋ ﺩﻮﺟﻮﻤﻟﺍ QR ﺰﻣﺭ ﺢﺴﻣﺍﻭ \"add new device\" ﻂﻐﺿﺍ"
+
+#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
+msgid "Bookmark connect.comma.ai to your home screen to use it like an app"
+msgstr "ﻖﻴﺒﻄﺘﻛ ﻪﻣﺍﺪﺨﺘﺳﻻ ﺔﻴﺴﻴﺋﺮﻟﺍ ﻚﺘﺷﺎﺷ ﻲﻓ connect.comma.ai ﻆﻔﺣﺍ"
+
+#: openpilot/selfdrive/ui/widgets/pairing_dialog.py
+msgid "QR Code Error"
+msgstr "QR ﺰﻣﺭ ﻲﻓ ﺄﻄﺧ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+#: openpilot/selfdrive/ui/onroad/hud_renderer.py
+msgid "MAX"
+msgstr "ﻰﺼﻗﻷﺍ"
+
+#: openpilot/selfdrive/ui/layouts/settings/initial_cruise_speed.py
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+#: openpilot/selfdrive/ui/onroad/hud_renderer.py
+msgid "mph"
+msgstr "ﺔﻋﺎﺳ/ﻞﻴﻣ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Pay Attention"
+msgstr "ﻪﺒﺘﻧﺍ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Driver Distracted"
+msgstr "ﺖﺘﺸﻣ ﻖﺋﺎﺴﻟﺍ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Welcome to openpilot"
+msgstr "openpilot ﻲﻓ ﻚﺑ ﺎﺒﺣﺮﻣ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Let's review the functionality and limitations of openpilot before getting started."
+msgstr ".ﺃﺪﺒﻧ ﻥﺃ ﻞﺒﻗ ﻩﺩﻭﺪﺣﻭ openpilot ﻒﺋﺎﻇﻭ ﺽﺮﻌﺘﺴﻨﻟ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Improve Driver Monitoring"
+msgstr "ﻖﺋﺎﺴﻟﺍ ﺔﺒﻗﺍﺮﻣ ﻦﻴﺴﺤﺗ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Congratulations! You have completed openpilot training."
+msgstr ".openpilot ﺐﻳﺭﺪﺗ ﺖﻠﻤﻛﺃ !ﻙﻭﺮﺒﻣ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Begin Training"
+msgstr "ﺐﻳﺭﺪﺘﻟﺍ ﺀﺪﺑ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "No"
+msgstr "ﻻ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Yes"
+msgstr "ﻢﻌﻧ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "This guide can be replayed at any time from the device settings."
+msgstr ".ﺯﺎﻬﺠﻟﺍ ﺕﺍﺩﺍﺪﻋﺇ ﻦﻣ ﺖﻗﻭ ﻱﺃ ﻲﻓ ﻞﻴﻟﺪﻟﺍ ﺍﺬﻫ ﻞﻴﻐﺸﺗ ﺓﺩﺎﻋﺇ ﻦﻜﻤﻳ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "To read more about openpilot, visit github.com/commaai/openpilot and join the community at discord.comma.ai."
+msgstr ".discord.comma.ai ﻰﻠﻋ ﻊﻤﺘﺠﻤﻟﺍ ﻰﻟﺇ ﻢﻀﻧﺍﻭ github.com/commaai/openpilot ﺭﺯ ،openpilot ﻦﻋ ﺪﻳﺰﻤﻠﻟ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Restart"
+msgstr "ﺀﺪﺒﻟﺍ ﺓﺩﺎﻋﺇ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Finish Training"
+msgstr "ﺐﻳﺭﺪﺘﻟﺍ ﺀﺎﻬﻧﺇ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "What is openpilot?"
+msgstr "؟openpilot ﻮﻫ ﺎﻣ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Before we continue, please confirm the following:"
+msgstr ":ﻲﻠﻳ ﺎﻣ ﺪﻛﺃ ،ﻞﻤﻜﻧ ﻥﺃ ﻞﺒﻗ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "The Driving Path"
+msgstr "ﺓﺩﺎﻴﻘﻟﺍ ﺭﺎﺴﻣ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Tap the driving path to continue"
+msgstr "ﺔﻌﺑﺎﺘﻤﻠﻟ ﺓﺩﺎﻴﻘﻟﺍ ﺭﺎﺴﻣ ﻂﻐﺿﺍ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "The Lead Car Indicator"
+msgstr "ﺔﻴﻣﺎﻣﻷﺍ ﺓﺭﺎﻴﺴﻟﺍ ﺮﺷﺆﻣ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "How to engage and control openpilot"
+msgstr "ﻪﻴﻓ ﻢﻜﺤﺘﻟﺍﻭ openpilot ﻞﻴﻐﺸﺗ ﺔﻴﻔﻴﻛ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Engage openpilot"
+msgstr "openpilot ﻞﻴﻐﺸﺗ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Tap “SET” in the image to continue"
+msgstr "ﺔﻌﺑﺎﺘﻤﻠﻟ ﺓﺭﻮﺼﻟﺍ ﻲﻓ ”SET“ ﻂﻐﺿﺍ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Driver Monitoring"
+msgstr "ﻖﺋﺎﺴﻟﺍ ﺔﺒﻗﺍﺮﻣ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Tap the driver to continue"
+msgstr "ﺔﻌﺑﺎﺘﻤﻠﻟ ﻖﺋﺎﺴﻟﺍ ﻂﻐﺿﺍ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Distracted Driving"
+msgstr "ﺖﺘﺸﺘﻟﺍ ﻊﻣ ﺓﺩﺎﻴﻘﻟﺍ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Tap the alert to continue"
+msgstr "ﺔﻌﺑﺎﺘﻤﻠﻟ ﻪﻴﺒﻨﺘﻟﺍ ﻂﻐﺿﺍ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Adjust the Max Speed"
+msgstr "ﻯﻮﺼﻘﻟﺍ ﺔﻋﺮﺴﻟﺍ ﻂﺒﺿ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Tap the max speed to continue"
+msgstr "ﺔﻌﺑﺎﺘﻤﻠﻟ ﻯﻮﺼﻘﻟﺍ ﺔﻋﺮﺴﻟﺍ ﻂﻐﺿﺍ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "How to change lanes with openpilot"
+msgstr "openpilot ﻡﺍﺪﺨﺘﺳﺎﺑ ﺭﺎﺴﻤﻟﺍ ﺮﻴﻴﻐﺗ ﺔﻴﻔﻴﻛ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Perform Lane Change"
+msgstr "ﺭﺎﺴﻤﻟﺍ ﺮﻴﻴﻐﺗ ﺬﻴﻔﻨﺗ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Tap the steering wheel to continue"
+msgstr "ﺔﻌﺑﺎﺘﻤﻠﻟ ﺓﺩﺎﻴﻘﻟﺍ ﺔﻠﺠﻋ ﻂﻐﺿﺍ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "How to disengage openpilot"
+msgstr "openpilot ﻑﺎﻘﻳﺇ ﺔﻴﻔﻴﻛ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Limited Features"
+msgstr "ﺓﺩﻭﺪﺤﻣ ﺎﻳﺍﺰﻣ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Disengage openpilot"
+msgstr "openpilot ﻑﺎﻘﻳﺇ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Tap the brake pedal to continue"
+msgstr "ﺔﻌﺑﺎﺘﻤﻠﻟ ﻞﻣﺍﺮﻔﻟﺍ ﺔﺳﺍﻭﺩ ﻂﻐﺿﺍ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Let's review. openpilot can:"
+msgstr ":ﻥﺃ openpilot ﻊﻴﻄﺘﺴﻳ .ﻊﺟﺍﺮﻨﻟ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "openpilot cannot:"
+msgstr ":ﻥﺃ openpilot ﻊﻴﻄﺘﺴﻳ ﻻ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Help improve driver monitoring by including your driving data in the training data set."
+msgstr ".ﺐﻳﺭﺪﺘﻟﺍ ﺕﺎﻧﺎﻴﺑ ﺔﻋﻮﻤﺠﻣ ﻲﻓ ﻚﺗﺩﺎﻴﻗ ﺕﺎﻧﺎﻴﺑ ﺝﺍﺭﺩﺈﺑ ﻖﺋﺎﺴﻟﺍ ﺔﺒﻗﺍﺮﻣ ﻦﻴﺴﺤﺗ ﻲﻓ ﺪﻋﺎﺳ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Your preference can be changed at any time in Settings. Would you like to share your data?"
+msgstr "؟ﻚﺗﺎﻧﺎﻴﺑ ﺔﻛﺭﺎﺸﻣ ﺪﻳﺮﺗ ﻞﻫ .ﺕﺍﺩﺍﺪﻋﻹﺍ ﻦﻣ ﺖﻗﻭ ﻱﺃ ﻲﻓ ﻚﻠﻴﻀﻔﺗ ﺮﻴﻴﻐﺗ ﻚﻨﻜﻤﻳ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "openpilot is an advanced driver assistance system."
+msgstr ".ﻖﺋﺎﺴﻟﺍ ﺓﺪﻋﺎﺴﻤﻟ ﺎﻣﺪﻘﺘﻣ ﺎﻣﺎﻈﻧ openpilot ﺪﻌﻳ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "I will keep my eyes on the road."
+msgstr ".ﻖﻳﺮﻄﻟﺍ ﻰﻠﻋ ﻲﻨﻴﻋ ﻲﻘﺑﺄﺳ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "I will be ready to take over at any time."
+msgstr ".ﺖﻗﻭ ﻱﺃ ﻲﻓ ﺓﺩﺎﻴﻘﻟﺍ ﻲﻟﻮﺘﻟ ﺍﺪﻌﺘﺴﻣ ﻥﻮﻛﺄﺳ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "I will be ready to take over at any time!"
+msgstr "!ﺖﻗﻭ ﻱﺃ ﻲﻓ ﺓﺩﺎﻴﻘﻟﺍ ﻲﻟﻮﺘﻟ ﺍﺪﻌﺘﺴﻣ ﻥﻮﻛﺄﺳ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "openpilot uses the road-facing camera to plan the best path to drive."
+msgstr ".ﺓﺩﺎﻴﻘﻠﻟ ﺭﺎﺴﻣ ﻞﻀﻓﺃ ﻂﻴﻄﺨﺘﻟ ﻖﻳﺮﻄﻠﻟ ﺔﻬﺟﻮﻤﻟﺍ ﺍﺮﻴﻣﺎﻜﻟﺍ openpilot ﻡﺪﺨﺘﺴﻳ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Alongside this path, lane lines are displayed in white and road edges are displayed in red."
+msgstr ".ﺮﻤﺣﻷﺍ ﻥﻮﻠﻟﺎﺑ ﻖﻳﺮﻄﻟﺍ ﻑﺍﻮﺣﻭ ﺾﻴﺑﻷﺍ ﻥﻮﻠﻟﺎﺑ ﺭﺎﺴﻤﻟﺍ ﻁﻮﻄﺧ ﺮﻬﻈﺗ ،ﺭﺎﺴﻤﻟﺍ ﺍﺬﻫ ﺐﻧﺎﺠﺑ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Press + or - on your cruise control inputs to adjust the max speed shown in the upper left corner."
+msgstr ".ﻯﺮﺴﻴﻟﺍ ﺔﻳﻮﻠﻌﻟﺍ ﺔﻳﻭﺍﺰﻟﺍ ﻲﻓ ﺓﺮﻫﺎﻈﻟﺍ ﻯﻮﺼﻘﻟﺍ ﺔﻋﺮﺴﻟﺍ ﻂﺒﻀﻟ ﺔﻋﺮﺴﻟﺍ ﺖﺒﺜﻣ ﺭﺍﺭﺯﺃ ﻲﻓ - ﻭﺃ + ﻂﻐﺿﺍ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "This is only a maximum, not a set speed. openpilot may drive slower for curves, the road scene, red lights, and stop signs."
+msgstr ".ﻒﻗﻮﺘﻟﺍ ﺕﺎﻣﻼﻋ ﻭﺃ ﺀﺍﺮﻤﺤﻟﺍ ﺕﺍﺭﺎﺷﻹﺍ ﻭﺃ ﻖﻳﺮﻄﻟﺍ ﺪﻬﺸﻣ ﻭﺃ ﺕﺎﻔﻄﻌﻨﻤﻟﺍ ﺐﺒﺴﺑ ﻞﻗﺃ ﺔﻋﺮﺴﺑ openpilot ﺩﻮﻘﻳ ﺪﻗ .ﺔﺘﺑﺎﺛ ﺔﻋﺮﺳ ﺖﺴﻴﻟﻭ ،ﻂﻘﻓ ﻯﻮﺼﻗ ﺔﻋﺮﺳ ﻩﺬﻫ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "When you encounter a potentially unsafe situation or need to exit a highway, disengage openpilot by pressing the brake pedal."
+msgstr ".ﻞﻣﺍﺮﻔﻟﺍ ﺔﺳﺍﻭﺩ ﻰﻠﻋ ﻂﻐﻀﻟﺎﺑ openpilot ﻒﻗﻭﺃ ،ﻊﻳﺮﺴﻟﺍ ﻖﻳﺮﻄﻟﺍ ﻦﻣ ﺝﻭﺮﺨﻠﻟ ﺝﺎﺘﺤﺗ ﻭﺃ ﻦﻣﺁ ﺮﻴﻏ ﻥﻮﻜﻳ ﺪﻗ ﺎﻔﻗﻮﻣ ﻪﺟﺍﻮﺗ ﺎﻣﺪﻨﻋ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Keep in mind that openpilot will not recognize certain scenarios including construction zones, close cut-ins, or pedestrians."
+msgstr ".ﺓﺎﺸﻤﻟﺍﻭ ،ﻯﺮﺧﺃ ﺕﺍﺭﺎﻴﺳ ﻦﻣ ﺐﻳﺮﻘﻟﺍ ﺊﺟﺎﻔﻤﻟﺍ ﻝﻮﺧﺪﻟﺍﻭ ،ﺕﺍﺀﺎﺸﻧﻹﺍ ﻖﻃﺎﻨﻣ ﺎﻬﻨﻣ ،ﺔﻨﻴﻌﻣ ﻒﻗﺍﻮﻣ ﻰﻠﻋ ﻑﺮﻌﺘﻳ ﻦﻟ openpilot ﻥﺃ ﺮﻛﺬﺗ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "You must stay alert and be ready to retake control of the vehicle at all times."
+msgstr ".ﺕﺎﻗﻭﻷﺍ ﻊﻴﻤﺟ ﻲﻓ ﺓﺭﺎﻴﺴﻟﺍ ﻲﻓ ﻢﻜﺤﺘﻟﺍ ﺓﺩﺎﻌﺘﺳﻻ ﺍﺪﻌﺘﺴﻣﻭ ﺎﻬﺒﺘﻨﻣ ﻰﻘﺒﺗ ﻥﺃ ﺐﺠﻳ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Determine a path to drive."
+msgstr ".ﺓﺩﺎﻴﻘﻠﻟ ﺭﺎﺴﻣ ﺪﻳﺪﺤﺗ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Maintain a maximum speed."
+msgstr ".ﻯﻮﺼﻗ ﺔﻋﺮﺳ ﻰﻠﻋ ﻅﺎﻔﺤﻟﺍ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Maintain a safe distance from a lead car."
+msgstr ".ﺔﻴﻣﺎﻣﻷﺍ ﺓﺭﺎﻴﺴﻟﺍ ﻦﻣ ﺔﻨﻣﺁ ﺔﻓﺎﺴﻣ ﻰﻠﻋ ﻅﺎﻔﺤﻟﺍ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Change lanes with driver assistance."
+msgstr ".ﻖﺋﺎﺴﻟﺍ ﺓﺪﻋﺎﺴﻤﺑ ﺭﺎﺴﻤﻟﺍ ﺮﻴﻴﻐﺗ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Stay engaged while the driver is distracted."
+msgstr ".ﻖﺋﺎﺴﻟﺍ ﺖﺘﺸﺗ ﺀﺎﻨﺛﺃ ﻼﻐﺸﻣ ﺀﺎﻘﺒﻟﺍ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "See other cars during a lane change."
+msgstr ".ﺭﺎﺴﻤﻟﺍ ﺮﻴﻴﻐﺗ ﺀﺎﻨﺛﺃ ﻯﺮﺧﻷﺍ ﺕﺍﺭﺎﻴﺴﻟﺍ ﺔﻳﺅﺭ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Avoid construction barriers, cones, or pedestrians."
+msgstr ".ﺓﺎﺸﻤﻟﺍ ﻭﺃ ﻉﺎﻤﻗﻷﺍ ﻭﺃ ﺕﺍﺀﺎﺸﻧﻹﺍ ﺰﺟﺍﻮﺣ ﺐﻨﺠﺗ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "React to unsafe situations like close vehicle cut-ins or road hazards."
+msgstr ".ﻖﻳﺮﻄﻟﺍ ﺮﻃﺎﺨﻣ ﻭﺃ ﺐﻳﺮﻘﻟﺍ ﺊﺟﺎﻔﻤﻟﺍ ﻝﻮﺧﺪﻟﺍ ﻞﺜﻣ ﺔﻨﻣﻵﺍ ﺮﻴﻏ ﻒﻗﺍﻮﻤﻠﻟ ﺔﺑﺎﺠﺘﺳﻻﺍ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "A driver assistance system is not a self-driving car."
+msgstr ".ﺓﺩﺎﻴﻘﻟﺍ ﺔﻴﺗﺍﺫ ﺓﺭﺎﻴﺳ ﺲﻴﻟ ﻖﺋﺎﺴﻟﺍ ﺓﺪﻋﺎﺴﻣ ﻡﺎﻈﻧ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "This means openpilot is designed to work with you, not without you."
+msgstr ".ﻚﻧﻭﺪﺑ ﻻ ،ﻚﻌﻣ ﻞﻤﻌﻴﻟ ﻢﻤﺼﻣ openpilot ﻥﺃ ﻲﻨﻌﻳ ﺍﺬﻫ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Your attention is required at all times to drive with openpilot."
+msgstr ".openpilot ﻊﻣ ﺓﺩﺎﻴﻘﻠﻟ ﺕﺎﻗﻭﻷﺍ ﻊﻴﻤﺟ ﻲﻓ ﺏﻮﻠﻄﻣ ﻚﻫﺎﺒﺘﻧﺍ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "The lead car indicator is displayed as a triangle under the lead car."
+msgstr ".ﺔﻴﻣﺎﻣﻷﺍ ﺓﺭﺎﻴﺴﻟﺍ ﻞﻔﺳﺃ ﺚﻠﺜﻣ ﻞﻜﺷ ﻰﻠﻋ ﺔﻴﻣﺎﻣﻷﺍ ﺓﺭﺎﻴﺴﻟﺍ ﺮﺷﺆﻣ ﺮﻬﻈﻳ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "openpilot can detect 2 cars simultaneously. The second triangle will appear when a cut-in is detected."
+msgstr ".ﻯﺮﺧﺃ ﺓﺭﺎﻴﺳ ﻦﻣ ﺊﺟﺎﻔﻣ ﻝﻮﺧﺩ ﻑﺎﺸﺘﻛﺍ ﺪﻨﻋ ﻲﻧﺎﺜﻟﺍ ﺚﻠﺜﻤﻟﺍ ﺮﻬﻈﻴﺳ .ﺪﺣﺍﻭ ﺖﻗﻭ ﻲﻓ ﻦﻴﺗﺭﺎﻴﺳ ﻑﺎﺸﺘﻛﺍ openpilot ﻊﻴﻄﺘﺴﻳ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "If no triangle is present, your car may be using its stock ACC system, and some openpilot features may not be available."
+msgstr ".openpilot ﺎﻳﺍﺰﻣ ﺾﻌﺑ ﺮﻓﻮﺘﺗ ﻻ ﺪﻗﻭ ،ﻲﻠﺻﻷﺍ ACC ﻡﺎﻈﻧ ﻡﺪﺨﺘﺴﺗ ﻚﺗﺭﺎﻴﺳ ﻥﻮﻜﺗ ﺪﻘﻓ ،ﺚﻠﺜﻣ ﻱﺃ ﺮﻬﻈﻳ ﻢﻟ ﺍﺫﺇ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "openpilot is controlled using your car's cruise control inputs."
+msgstr ".ﻚﺗﺭﺎﻴﺳ ﻲﻓ ﺔﻋﺮﺴﻟﺍ ﺖﺒﺜﻣ ﺭﺍﺭﺯﺃ ﻡﺍﺪﺨﺘﺳﺎﺑ openpilot ﻲﻓ ﻢﻜﺤﺘﻳ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "These are usually located on the steering wheel or on a control lever near the steering column."
+msgstr ".ﻪﻴﺟﻮﺘﻟﺍ ﺩﻮﻤﻋ ﺏﺮﻗ ﻢﻜﺤﺗ ﻉﺍﺭﺫ ﻰﻠﻋ ﻭﺃ ﺓﺩﺎﻴﻘﻟﺍ ﺔﻠﺠﻋ ﻰﻠﻋ ﺓﺩﺎﻋ ﺭﺍﺭﺯﻷﺍ ﻩﺬﻫ ﺪﺟﻮﺗ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "When you are ready to engage openpilot at a comfortable speed, engage the cruise control system and press “SET” to begin."
+msgstr ".ﺀﺪﺒﻠﻟ ”SET“ ﻂﻐﺿﺍﻭ ﺔﻋﺮﺴﻟﺍ ﺖﺒﺜﻣ ﻡﺎﻈﻧ ﻞﻐﺷ ،ﺔﺤﻳﺮﻣ ﺔﻋﺮﺴﺑ openpilot ﻞﻴﻐﺸﺘﻟ ﺍﺪﻌﺘﺴﻣ ﻥﻮﻜﺗ ﺎﻣﺪﻨﻋ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "A green border will appear around the screen whenever openpilot is engaged."
+msgstr ".ﻼﻐﺸﻣ openpilot ﻥﺎﻛ ﺎﻤﻠﻛ ﺔﺷﺎﺸﻟﺍ ﻝﻮﺣ ﺮﻀﺧﺃ ﺭﺎﻃﺇ ﺮﻬﻈﻴﺳ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "openpilot monitors your awareness through the device's driver-facing camera."
+msgstr ".ﻖﺋﺎﺴﻠﻟ ﺔﻬﺟﻮﻤﻟﺍ ﺯﺎﻬﺠﻟﺍ ﺍﺮﻴﻣﺎﻛ ﺮﺒﻋ ﻚﻫﺎﺒﺘﻧﺍ openpilot ﺐﻗﺍﺮﻳ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "If openpilot senses that your eyes aren't on the road, the system will go through a series of alerts and actions."
+msgstr ".ﺕﺍﺀﺍﺮﺟﻹﺍﻭ ﺕﺎﻬﻴﺒﻨﺘﻟﺍ ﻦﻣ ﺔﻠﺴﻠﺴﺑ ﻡﺎﻈﻨﻟﺍ ﺮﻤﻴﺳ ،ﻖﻳﺮﻄﻟﺍ ﻰﻠﻋ ﺎﺘﺴﻴﻟ ﻚﻴﻨﻴﻋ ﻥﺃ openpilot ﺮﻌﺸﺘﺳﺍ ﺍﺫﺇ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "You must pay attention at all times."
+msgstr ".ﺕﺎﻗﻭﻷﺍ ﻊﻴﻤﺟ ﻲﻓ ﻪﺒﺘﻨﺗ ﻥﺃ ﺐﺠﻳ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "If you are distracted, openpilot will show alerts of increasing severity, and you will be locked out from engaging."
+msgstr ".ﻪﻠﻴﻐﺸﺗ ﻚﻴﻠﻋ ﻊﻨﻤﻴﺳﻭ ،ﺓﺭﻮﻄﺨﻟﺍ ﺓﺪﻳﺍﺰﺘﻣ ﺕﺎﻬﻴﺒﻨﺗ openpilot ﺽﺮﻌﻴﺳ ،ﺎﺘﺘﺸﻣ ﺖﻨﻛ ﺍﺫﺇ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "If the problem persists, the system will begin decelerating the vehicle."
+msgstr ".ﺓﺭﺎﻴﺴﻟﺍ ﺀﺎﻄﺑﺈﺑ ﻡﺎﻈﻨﻟﺍ ﺃﺪﺒﻴﺳ ،ﺔﻠﻜﺸﻤﻟﺍ ﺕﺮﻤﺘﺳﺍ ﺍﺫﺇ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "If you are traveling above 20 mph (32 km/h), openpilot can perform a lane change."
+msgstr ".ﺭﺎﺴﻤﻠﻟ ﺮﻴﻴﻐﺗ ﺬﻴﻔﻨﺗ openpilot ﻊﻴﻄﺘﺴﻳ ،ﺔﻋﺎﺳ/ﻢﻛ 32 ﻱﺃ ،ﺔﻋﺎﺳ/ﻞﻴﻣ 20 ﻦﻣ ﻰﻠﻋﺃ ﺔﻋﺮﺴﺑ ﺮﻴﺴﺗ ﺖﻨﻛ ﺍﺫﺇ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Keep in mind that it is not capable of checking if a lane change is safe. This is your job."
+msgstr ".ﺖﻧﺃ ﻚﺘﻴﻟﻭﺆﺴﻣ ﻩﺬﻫ .ﺎﻨﻣﺁ ﺭﺎﺴﻤﻟﺍ ﺮﻴﻴﻐﺗ ﻥﺎﻛ ﺍﺫﺇ ﺎﻤﻣ ﻖﻘﺤﺘﻟﺍ ﻰﻠﻋ ﺭﺩﺎﻗ ﺮﻴﻏ ﻪﻧﺃ ﺮﻛﺬﺗ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Once initiated, openpilot will change lanes regardless if another vehicle is present."
+msgstr ".ﻯﺮﺧﺃ ﺓﺭﺎﻴﺳ ﺩﻮﺟﻭ ﻦﻋ ﺮﻈﻨﻟﺍ ﺾﻐﺑ ﺭﺎﺴﻤﻟﺍ openpilot ﺮﻴﻐﻴﺳ ،ﺭﺎﺴﻤﻟﺍ ﺮﻴﻴﻐﺗ ﺀﺪﺑ ﺩﺮﺠﻤﺑ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "With openpilot engaged, turn on your signal and check your surroundings."
+msgstr ".ﻚﻄﻴﺤﻣ ﻦﻣ ﻖﻘﺤﺗﻭ ﻑﺎﻄﻌﻧﻻﺍ ﺓﺭﺎﺷﺇ ﻞﻐﺷ ،openpilot ﻞﻴﻐﺸﺗ ﺀﺎﻨﺛﺃ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "When it's safe, gently nudge the steering wheel towards your desired lane."
+msgstr ".ﻩﺪﻳﺮﺗ ﻱﺬﻟﺍ ﺭﺎﺴﻤﻟﺍ ﻮﺤﻧ ﻒﻄﻠﺑ ﺓﺩﺎﻴﻘﻟﺍ ﺔﻠﺠﻋ ﻙﺮﺣ ،ﺎﻨﻣﺁ ﺮﻣﻷﺍ ﻥﻮﻜﻳ ﺎﻣﺪﻨﻋ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "The sequence of turn signal and wheel nudge will prompt openpilot to change lanes."
+msgstr ".ﺭﺎﺴﻤﻟﺍ ﺮﻴﻐﻳ openpilot ﻞﻌﺠﻴﺳ ﺓﺩﺎﻴﻘﻟﺍ ﺔﻠﺠﻋ ﻚﻳﺮﺤﺗ ﻢﺛ ﻑﺎﻄﻌﻧﻻﺍ ﺓﺭﺎﺷﺇ ﻞﺴﻠﺴﺗ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "While openpilot is engaged, you may keep your hands on the wheel to override steering controls."
+msgstr ".ﺎﻳﻭﺪﻳ ﻪﻴﺟﻮﺘﻟﺍ ﻲﻓ ﻢﻜﺤﺘﻠﻟ ﺓﺩﺎﻴﻘﻟﺍ ﺔﻠﺠﻋ ﻰﻠﻋ ﻚﻳﺪﻳ ﺀﺎﻘﺑﺇ ﻚﻨﻜﻤﻳ ،openpilot ﻞﻴﻐﺸﺗ ﺀﺎﻨﺛﺃ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Both steering and distance to the lead car will be managed by openpilot until the brake pedal is pressed to disengage."
+msgstr ".ﻪﻓﺎﻘﻳﻹ ﻞﻣﺍﺮﻔﻟﺍ ﺔﺳﺍﻭﺩ ﻂﻐﻀﺗ ﻰﺘﺣ ﺎﻌﻣ ﺔﻴﻣﺎﻣﻷﺍ ﺓﺭﺎﻴﺴﻟﺍ ﻦﻋ ﺔﻓﺎﺴﻤﻟﺍﻭ ﻪﻴﺟﻮﺘﻟﺍ ﻲﻓ openpilot ﻢﻜﺤﺘﻴﺳ"
+
+#: openpilot/selfdrive/ui/layouts/training_guide.py
+msgid "Tap the lead car indicator"
+msgstr "ﺔﻴﻣﺎﻣﻷﺍ ﺓﺭﺎﻴﺴﻟﺍ ﺮﺷﺆﻣ ﻂﻐﺿﺍ"
+
+#: openpilot/selfdrive/ui/layouts/home.py
+msgid "UPDATE"
+msgstr "ﺚﻳﺪﺤﺗ"
+
+#: openpilot/selfdrive/ui/layouts/home.py
+msgid "{} ALERT"
+msgid_plural "{} ALERTS"
+msgstr[0] "ﻪﻴﺒﻨﺗ {}"
+msgstr[1] "ﺕﺎﻬﻴﺒﻨﺗ {}"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "--"
+msgstr "--"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "ETH"
+msgstr "ETH"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "2G"
+msgstr "2G"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "3G"
+msgstr "3G"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "LTE"
+msgstr "LTE"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "5G"
+msgstr "5G"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "TEMP"
+msgstr "ﺓﺭﺍﺮﺤﻟﺍ"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "GOOD"
+msgstr "ﺓﺪﻴﺟ"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "VEHICLE"
+msgstr "ﺔﺒﻛﺮﻤﻟﺍ"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "ONLINE"
+msgstr "ﻞﺼﺘﻣ"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "OFFLINE"
+msgstr "ﻞﺼﺘﻣ ﺮﻴﻏ"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "Unknown"
+msgstr "ﻑﻭﺮﻌﻣ ﺮﻴﻏ"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "HIGH"
+msgstr "ﺔﻴﻟﺎﻋ"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "NO"
+msgstr "ﻻ"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "PANDA"
+msgstr "PANDA"
+
+#: openpilot/selfdrive/ui/layouts/sidebar.py
+msgid "ERROR"
+msgstr "ﺄﻄﺧ"
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "Welcome to sunnypilot"
+msgstr "sunnypilot ﻲﻓ ﻚﺑ ﺎﺒﺣﺮﻣ"
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "You must accept the Terms of Service to use sunnypilot. Read the latest terms at https://sunnypilot.ai/terms before continuing."
+msgstr ".ﺔﻌﺑﺎﺘﻤﻟﺍ ﻞﺒﻗ https://sunnypilot.ai/terms ﻰﻠﻋ ﻁﻭﺮﺸﻟﺍ ﺙﺪﺣﺃ ﺃﺮﻗﺍ .sunnypilot ﻡﺍﺪﺨﺘﺳﻻ ﺔﻣﺪﺨﻟﺍ ﻁﻭﺮﺷ ﻞﺒﻘﺗ ﻥﺃ ﺐﺠﻳ"
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "Decline"
+msgstr "ﺾﻓﺭ"
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "Agree"
+msgstr "ﺔﻘﻓﺍﻮﻣ"
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "You must accept the Terms of Service in order to use sunnypilot."
+msgstr ".sunnypilot ﻡﺪﺨﺘﺴﺗ ﻲﻜﻟ ﺔﻣﺪﺨﻟﺍ ﻁﻭﺮﺷ ﻞﺒﻘﺗ ﻥﺃ ﺐﺠﻳ"
+
+#: openpilot/selfdrive/ui/layouts/onboarding.py
+msgid "Decline, uninstall sunnypilot"
+msgstr "sunnypilot ﺖﻴﺒﺜﺗ ﺀﺎﻐﻟﺇﻭ ،ﺾﻓﺭ"
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Device"
+msgstr "ﺯﺎﻬﺠﻟﺍ"
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Network"
+msgstr "ﺔﻜﺒﺸﻟﺍ"
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Toggles"
+msgstr "ﻞﻴﻐﺸﺘﻟﺍ ﺕﺍﺭﺎﻴﺧ"
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Software"
+msgstr "ﺞﻣﺎﻧﺮﺒﻟﺍ"
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Firehose"
+msgstr "Firehose"
+
+#: openpilot/selfdrive/ui/layouts/settings/settings.py
+msgid "Developer"
+msgstr "ﺭﻮﻄﻤﻟﺍ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Preview the driver facing camera to ensure that driver monitoring has good visibility. (vehicle must be off)"
+msgstr ".ﺓﺄﻔﻄﻣ ﺓﺭﺎﻴﺴﻟﺍ ﻥﻮﻜﺗ ﻥﺃ ﺐﺠﻳ .ﺡﻮﺿﻮﺑ ﻯﺮﺗ ﻖﺋﺎﺴﻟﺍ ﺔﺒﻗﺍﺮﻣ ﻥﺃ ﻦﻣ ﺪﻛﺄﺘﻠﻟ ﻖﺋﺎﺴﻠﻟ ﺔﻬﺟﻮﻤﻟﺍ ﺍﺮﻴﻣﺎﻜﻟﺍ ﻦﻳﺎﻋ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "sunnypilot requires the device to be mounted within 4° left or right and within 5° up or 9° down."
+msgstr ".ﻞﻔﺳﻸﻟ °9 ﻭﺃ ﻰﻠﻋﻸﻟ °5 ﻦﻤﺿﻭ ﺍﺭﺎﺴﻳ ﻭﺃ ﺎﻨﻴﻤﻳ °4 ﻦﻤﺿ ﺯﺎﻬﺠﻟﺍ ﺐﻴﻛﺮﺗ sunnypilot ﺐﻠﻄﺘﻳ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Review the rules, features, and limitations of sunnypilot"
+msgstr "ﻩﺩﻭﺪﺣﻭ ﻩﺎﻳﺍﺰﻣﻭ sunnypilot ﺪﻋﺍﻮﻗ ﺔﻌﺟﺍﺮﻣ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Select a language"
+msgstr "ﺔﻐﻟ ﺮﺘﺧﺍ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Are you sure you want to reset calibration?"
+msgstr "؟ﺓﺮﻳﺎﻌﻤﻟﺍ ﻂﺒﺿ ﺓﺩﺎﻋﺇ ﺪﻳﺮﺗ ﻚﻧﺃ ﺪﻛﺄﺘﻣ ﺖﻧﺃ ﻞﻫ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Reset"
+msgstr "ﻂﺒﺿ ﺓﺩﺎﻋﺇ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "<br><br>Steering lag calibration is complete."
+msgstr "<br><br>.ﻪﻴﺟﻮﺘﻟﺍ ﺮﺧﺄﺗ ﺓﺮﻳﺎﻌﻣ ﺖﻠﻤﺘﻛﺍ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Are you sure you want to reboot?"
+msgstr "؟ﻞﻴﻐﺸﺘﻟﺍ ﺓﺩﺎﻋﺇ ﺪﻳﺮﺗ ﻚﻧﺃ ﺪﻛﺄﺘﻣ ﺖﻧﺃ ﻞﻫ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Reboot"
+msgstr "ﻞﻴﻐﺸﺘﻟﺍ ﺓﺩﺎﻋﺇ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Are you sure you want to power off?"
+msgstr "؟ﻞﻴﻐﺸﺘﻟﺍ ﻑﺎﻘﻳﺇ ﺪﻳﺮﺗ ﻚﻧﺃ ﺪﻛﺄﺘﻣ ﺖﻧﺃ ﻞﻫ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Power Off"
+msgstr "ﻞﻴﻐﺸﺘﻟﺍ ﻑﺎﻘﻳﺇ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Pair Device"
+msgstr "ﺯﺎﻬﺠﻟﺍ ﻂﺑﺭ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "PAIR"
+msgstr "ﻂﺑﺭ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Reset Calibration"
+msgstr "ﺓﺮﻳﺎﻌﻤﻟﺍ ﻂﺒﺿ ﺓﺩﺎﻋﺇ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "RESET"
+msgstr "ﻂﺒﺿ ﺓﺩﺎﻋﺇ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Dongle ID"
+msgstr "Dongle ID"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Serial"
+msgstr "ﻲﻠﺴﻠﺴﺘﻟﺍ ﻢﻗﺮﻟﺍ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Driver Camera"
+msgstr "ﻖﺋﺎﺴﻟﺍ ﺍﺮﻴﻣﺎﻛ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "PREVIEW"
+msgstr "ﺔﻨﻳﺎﻌﻣ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Review Training Guide"
+msgstr "ﺐﻳﺭﺪﺘﻟﺍ ﻞﻴﻟﺩ ﺔﻌﺟﺍﺮﻣ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "REVIEW"
+msgstr "ﺔﻌﺟﺍﺮﻣ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Regulatory"
+msgstr "ﺔﻴﻤﻴﻈﻨﺘﻟﺍ ﺕﺎﻣﻮﻠﻌﻤﻟﺍ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "VIEW"
+msgstr "ﺽﺮﻋ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Change Language"
+msgstr "ﺔﻐﻠﻟﺍ ﺮﻴﻴﻐﺗ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "CHANGE"
+msgstr "ﺮﻴﻴﻐﺗ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Disengage to Reset Calibration"
+msgstr "ﺓﺮﻳﺎﻌﻤﻟﺍ ﻂﺒﺿ ﺓﺩﺎﻋﻹ ﻞﻴﻐﺸﺘﻟﺍ ﻒﻗﻭﺃ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "<br><br>Steering lag calibration is {}% complete."
+msgstr "<br><br>.%{} ﺔﺒﺴﻨﺑ ﻪﻴﺟﻮﺘﻟﺍ ﺮﺧﺄﺗ ﺓﺮﻳﺎﻌﻣ ﺖﻠﻤﺘﻛﺍ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Disengage to Reboot"
+msgstr "ﺯﺎﻬﺠﻟﺍ ﻞﻴﻐﺸﺗ ﺓﺩﺎﻋﻹ ﻞﻴﻐﺸﺘﻟﺍ ﻒﻗﻭﺃ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Disengage to Power Off"
+msgstr "ﺯﺎﻬﺠﻟﺍ ﺀﺎﻔﻃﻹ ﻞﻴﻐﺸﺘﻟﺍ ﻒﻗﻭﺃ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "N/A"
+msgstr "ﺡﺎﺘﻣ ﺮﻴﻏ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid " Steering torque response calibration is complete."
+msgstr ".ﻪﻴﺟﻮﺘﻟﺍ ﻡﺰﻋ ﺔﺑﺎﺠﺘﺳﺍ ﺓﺮﻳﺎﻌﻣ ﺖﻠﻤﺘﻛﺍ "
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid " Your device is pointed {:.1f}° {} and {:.1f}° {}."
+msgstr ".{} °{:.1f} ﻭ {} °{:.1f} ﻪﺟﻮﻣ ﻙﺯﺎﻬﺟ "
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "down"
+msgstr "ﻞﻔﺳﻸﻟ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "up"
+msgstr "ﻰﻠﻋﻸﻟ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "left"
+msgstr "ﺭﺎﺴﻴﻠﻟ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "right"
+msgstr "ﻦﻴﻤﻴﻠﻟ"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid " Steering torque response calibration is {}% complete."
+msgstr ".%{} ﺔﺒﺴﻨﺑ ﻪﻴﺟﻮﺘﻟﺍ ﻡﺰﻋ ﺔﺑﺎﺠﺘﺳﺍ ﺓﺮﻳﺎﻌﻣ ﺖﻠﻤﺘﻛﺍ "
+
+#: openpilot/selfdrive/ui/layouts/settings/initial_cruise_speed.py
+#: openpilot/selfdrive/ui/onroad/hud_renderer.py
+msgid "km/h"
+msgstr "ﺔﻋﺎﺳ/ﻢﻛ"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Enable ADB"
+msgstr "ADB ﻞﻴﻌﻔﺗ"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Enable SSH"
+msgstr "SSH ﻞﻴﻌﻔﺗ"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "SSH Keys"
+msgstr "SSH ﺢﻴﺗﺎﻔﻣ"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Joystick Debug Mode"
+msgstr "ﻢﻜﺤﺘﻟﺍ ﺎﺼﻋ ﺢﻴﺤﺼﺗ ﻊﺿﻭ"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Longitudinal Maneuver Mode"
+msgstr "ﺔﻴﻟﻮﻄﻟﺍ ﺓﺭﻭﺎﻨﻤﻟﺍ ﻊﺿﻭ"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Lateral Maneuver Mode"
+msgstr "ﺔﻴﺒﻧﺎﺠﻟﺍ ﺓﺭﻭﺎﻨﻤﻟﺍ ﻊﺿﻭ"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "sunnypilot Longitudinal Control (Alpha)"
+msgstr "Alpha ﺔﺨﺴﻨﺑ sunnypilot ﻲﻓ ﻲﻟﻮﻄﻟﺍ ﻢﻜﺤﺘﻟﺍ"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "UI Debug Mode"
+msgstr "ﻡﺪﺨﺘﺴﻤﻟﺍ ﺔﻬﺟﺍﻭ ﺢﻴﺤﺼﺗ ﻊﺿﻭ"
+
+#: openpilot/selfdrive/ui/layouts/settings/developer.py
+msgid "Enable"
+msgstr "ﻞﻴﻌﻔﺗ"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "When enabled, pressing the accelerator pedal will disengage sunnypilot."
+msgstr ".sunnypilot ﻑﺎﻘﻳﺇ ﻰﻟﺇ ﺩﻮﻗﻮﻟﺍ ﺔﺳﺍﻭﺩ ﻰﻠﻋ ﻂﻐﻀﻟﺍ ﻱﺩﺆﻴﺳ ،ﻞﻴﻌﻔﺘﻟﺍ ﺪﻨﻋ"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Enable driver monitoring even when sunnypilot is not engaged."
+msgstr ".ﻼﻐﺸﻣ sunnypilot ﻥﻮﻜﻳ ﻻ ﺎﻣﺪﻨﻋ ﻰﺘﺣ ﻖﺋﺎﺴﻟﺍ ﺔﺒﻗﺍﺮﻣ ﻞﻴﻌﻔﺗ"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Upload data from the driver facing camera and help improve the driver monitoring algorithm."
+msgstr ".ﻖﺋﺎﺴﻟﺍ ﺔﺒﻗﺍﺮﻣ ﺔﻴﻣﺯﺭﺍﻮﺧ ﻦﻴﺴﺤﺗ ﻲﻓ ﺓﺪﻋﺎﺴﻤﻟﺍﻭ ﻖﺋﺎﺴﻠﻟ ﺔﻬﺟﻮﻤﻟﺍ ﺍﺮﻴﻣﺎﻜﻟﺍ ﺕﺎﻧﺎﻴﺑ ﻊﻓﺭ"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Display speed in km/h instead of mph."
+msgstr ".ﺔﻋﺎﺴﻟﺍ ﻲﻓ ﻞﻴﻤﻟﺍ ﻦﻣ ﻻﺪﺑ ﺔﻋﺎﺴﻟﺍ ﻲﻓ ﺮﺘﻣﻮﻠﻴﻜﻟﺎﺑ ﺔﻋﺮﺴﻟﺍ ﺽﺮﻋ"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Record and store microphone audio while driving. The audio will be included in the dashcam video in comma connect."
+msgstr ".comma connect ﻲﻓ ﺓﺭﺎﻴﺴﻟﺍ ﺍﺮﻴﻣﺎﻛ ﻮﻳﺪﻴﻓ ﻲﻓ ﺕﻮﺼﻟﺍ ﻦﻤﻀﻴﺳ .ﺓﺩﺎﻴﻘﻟﺍ ﺀﺎﻨﺛﺃ ﻪﻈﻔﺣﻭ ﻥﻮﻓﻭﺮﻜﻴﻤﻟﺍ ﺕﻮﺻ ﻞﻴﺠﺴﺗ"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Driving Personality"
+msgstr "ﺓﺩﺎﻴﻘﻟﺍ ﻂﻤﻧ"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Changing this setting will restart sunnypilot if the car is powered on."
+msgstr ".ﺔﻠﻐﺸﻣ ﺓﺭﺎﻴﺴﻟﺍ ﺖﻧﺎﻛ ﺍﺫﺇ sunnypilot ﻞﻴﻐﺸﺗ ﺪﻴﻌﻴﺳ ﺩﺍﺪﻋﻹﺍ ﺍﺬﻫ ﺮﻴﻴﻐﺗ"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Enable sunnypilot"
+msgstr "sunnypilot ﻞﻴﻌﻔﺗ"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Disengage on Accelerator Pedal"
+msgstr "ﺩﻮﻗﻮﻟﺍ ﺔﺳﺍﻭﺩ ﻰﻠﻋ ﻂﻐﻀﻟﺍ ﺪﻨﻋ ﻑﺎﻘﻳﻹﺍ"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Enable Lane Departure Warnings"
+msgstr "ﺭﺎﺴﻤﻟﺍ ﺓﺭﺩﺎﻐﻣ ﺕﺍﺮﻳﺬﺤﺗ ﻞﻴﻌﻔﺗ"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Always-On Driver Monitoring"
+msgstr "ﺎﻤﺋﺍﺩ ﻖﺋﺎﺴﻟﺍ ﺔﺒﻗﺍﺮﻣ"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Record and Upload Driver Camera"
+msgstr "ﺎﻬﻌﻓﺭﻭ ﻖﺋﺎﺴﻟﺍ ﺍﺮﻴﻣﺎﻛ ﻞﻴﺠﺴﺗ"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Record and Upload Microphone Audio"
+msgstr "ﻪﻌﻓﺭﻭ ﻥﻮﻓﻭﺮﻜﻴﻤﻟﺍ ﺕﻮﺻ ﻞﻴﺠﺴﺗ"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Use Metric System"
+msgstr "ﻱﺮﺘﻤﻟﺍ ﻡﺎﻈﻨﻟﺍ ﻡﺍﺪﺨﺘﺳﺍ"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Initial Max Speed"
+msgstr "ﺔﻴﻟﻭﻷﺍ ﻯﻮﺼﻘﻟﺍ ﺔﻋﺮﺴﻟﺍ"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Aggressive"
+msgstr "ﻲﺿﺎﻳﺭ"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Standard"
+msgstr "ﻱﺩﺎﻋ"
+
+#: openpilot/selfdrive/ui/layouts/settings/toggles.py
+msgid "Relaxed"
+msgstr "ﺉﺩﺎﻫ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "checking..."
+msgstr "...ﻖﻘﺤﺘﻟﺍ ﺭﺎﺟ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "downloading..."
+msgstr "...ﻞﻳﺰﻨﺘﻟﺍ ﺭﺎﺟ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "finalizing update..."
+msgstr "...ﺚﻳﺪﺤﺘﻟﺍ ﺀﺎﻬﻧﺇ ﺭﺎﺟ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "never"
+msgstr "ﺍﺪﺑﺃ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "now"
+msgstr "ﻥﻵﺍ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "CHECK"
+msgstr "ﻖﻘﺤﺗ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Are you sure you want to uninstall?"
+msgstr "؟ﺖﻴﺒﺜﺘﻟﺍ ﺀﺎﻐﻟﺇ ﺪﻳﺮﺗ ﻚﻧﺃ ﺪﻛﺄﺘﻣ ﺖﻧﺃ ﻞﻫ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Uninstall"
+msgstr "ﺖﻴﺒﺜﺘﻟﺍ ﺀﺎﻐﻟﺇ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Select a branch"
+msgstr "ﺎﻋﺮﻓ ﺮﺘﺧﺍ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "{} minute ago"
+msgid_plural "{} minutes ago"
+msgstr[0] "ﺔﻘﻴﻗﺩ {} ﻞﺒﻗ"
+msgstr[1] "ﻖﺋﺎﻗﺩ {} ﻞﺒﻗ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "{} hour ago"
+msgid_plural "{} hours ago"
+msgstr[0] "ﺔﻋﺎﺳ {} ﻞﺒﻗ"
+msgstr[1] "ﺕﺎﻋﺎﺳ {} ﻞﺒﻗ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "{} day ago"
+msgid_plural "{} days ago"
+msgstr[0] "ﻡﻮﻳ {} ﻞﺒﻗ"
+msgstr[1] "ﻡﺎﻳﺃ {} ﻞﺒﻗ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Updates are only downloaded while the car is off."
+msgstr ".ﺓﺄﻔﻄﻣ ﺓﺭﺎﻴﺴﻟﺍ ﻥﻮﻜﺗ ﺎﻣﺪﻨﻋ ﻻﺇ ﺕﺎﺜﻳﺪﺤﺘﻟﺍ ﻝﺰﻨﺗ ﻻ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Current Version"
+msgstr "ﻲﻟﺎﺤﻟﺍ ﺭﺍﺪﺻﻹﺍ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Download"
+msgstr "ﻞﻳﺰﻨﺗ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Install Update"
+msgstr "ﺚﻳﺪﺤﺘﻟﺍ ﺖﻴﺒﺜﺗ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "INSTALL"
+msgstr "ﺖﻴﺒﺜﺗ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Target Branch"
+msgstr "ﻑﺪﻬﺘﺴﻤﻟﺍ ﻉﺮﻔﻟﺍ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "SELECT"
+msgstr "ﺭﺎﻴﺘﺧﺍ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "failed to check for update"
+msgstr "ﺚﻳﺪﺤﺘﻟﺍ ﻦﻣ ﻖﻘﺤﺘﻟﺍ ﻞﺸﻓ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "UNINSTALL"
+msgstr "ﺖﻴﺒﺜﺘﻟﺍ ﺀﺎﻐﻟﺇ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "update available"
+msgstr "ﺚﻳﺪﺤﺗ ﺮﻓﻮﺘﻳ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "DOWNLOAD"
+msgstr "ﻞﻳﺰﻨﺗ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "up to date, last checked never"
+msgstr "ﻞﺒﻗ ﻦﻣ ﻖﻘﺤﺘﻟﺍ ﻢﺘﻳ ﻢﻟ ،ﺙﺪﺤﻣ"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "up to date, last checked {}"
+msgstr "{} ﻖﻘﺤﺗ ﺮﺧﺁ ،ﺙﺪﺤﻣ"
+
+#: openpilot/selfdrive/ui/onroad/alert_renderer.py
+msgid "sunnypilot Unavailable"
+msgstr "sunnypilot ﺡﺎﺘﻣ ﺮﻴﻏ"
+
+#: openpilot/selfdrive/ui/onroad/alert_renderer.py
+msgid "Waiting to start"
+msgstr "ﺀﺪﺒﻟﺍ ﺭﺎﻈﺘﻧﺎﺑ"
+
+#: openpilot/selfdrive/ui/onroad/alert_renderer.py
+msgid "TAKE CONTROL IMMEDIATELY"
+msgstr "ﺍﺭﻮﻓ ﺓﺩﺎﻴﻘﻟﺍ ﻝﻮﺗ"
+
+#: openpilot/selfdrive/ui/onroad/alert_renderer.py
+msgid "System Unresponsive"
+msgstr "ﺐﻴﺠﺘﺴﻳ ﻻ ﻡﺎﻈﻨﻟﺍ"
+
+#: openpilot/selfdrive/ui/onroad/alert_renderer.py
+msgid "Reboot Device"
+msgstr "ﺯﺎﻬﺠﻟﺍ ﻞﻴﻐﺸﺗ ﺪﻋﺃ"
+
+#: openpilot/selfdrive/ui/onroad/cabin_camera_dialog.py
+msgid "camera starting"
+msgstr "ﺍﺮﻴﻣﺎﻜﻟﺍ ﻞﻴﻐﺸﺗ ﺭﺎﺟ"
+
