@@ -208,6 +208,12 @@ class Multilang:
       if lang in self.codes:
         self._language = lang
 
+    # Saleh Pilot: mici UI has no language selector and LanguageSetting
+    # defaults to "en", so default to Arabic; missing strings fall back
+    # to English via tr().
+    if self._language == "en" and "ar" in self.codes:
+      self._language = "ar"
+
 
 multilang = Multilang()
 multilang.setup()
