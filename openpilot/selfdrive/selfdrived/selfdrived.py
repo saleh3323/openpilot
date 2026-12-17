@@ -184,6 +184,11 @@ class SelfdriveD:
 
     self.button_state_tracker = ButtonStateTracker()
 
+    # Saleh Pilot: blind-spot audio alert state
+    self.blind_spot_alert_enabled = self.params.get_bool("BlindSpot")
+    self.blind_spot_alert_active = False
+    self.blind_spot_alert_last_t = 0.
+
   def update_events(self, CS):
     """Compute onroadEvents from carState"""
 
@@ -387,6 +392,20 @@ class SelfdriveD:
       self.events_sp.add(custom.OnroadEventSP.EventName.laneTurnLeft)
     elif lane_turn_direction == TurnDirection.turnRight:
       self.events_sp.add(custom.OnroadEventSP.EventName.laneTurnRight)
+
+    # Saleh Pilot: blind-spot audio alert. Chime once when a vehicle is in the
+    # blind spot on the same side as the turn signal. Alert-only: no CAN sends,
+    # no control changes. Gated by the BlindSpot (Show Blind Spot Warnings) param.
+    blind_spot_alert = (self.blind_spot_alert_enabled and CS.vEgo > 2.8 and
+                        CS.leftBlinker != CS.rightBlinker and
+                        ((CS.leftBlindspot and CS.leftBlinker) or
+                         (CS.rightBlindspot and CS.rightBlinker)))
+    if blind_spot_alert and not self.blind_spot_alert_active:
+      now = time.monotonic()
+      if now - self.blind_spot_alert_last_t > 5.:
+        self.events_sp.add(custom.OnroadEventSP.EventName.e2eChime)
+        self.blind_spot_alert_last_t = now
+    self.blind_spot_alert_active = blind_spot_alert
 
     for i, pandaState in enumerate(self.sm['pandaStates']):
       # All pandas must match the list of safetyConfigs, and if outside this list, must be silent or noOutput
@@ -675,6 +694,7 @@ class SelfdriveD:
       self.is_metric = self.params.get_bool("IsMetric")
       self.is_ldw_enabled = self.params.get_bool("IsLdwEnabled")
       self.disengage_on_accelerator = self.params.get_bool("DisengageOnAccelerator")
+      self.blind_spot_alert_enabled = self.params.get_bool("BlindSpot")
       personality = self.params.get("LongitudinalPersonality", return_default=True)
       if personality != self._personality_param:
         self.personality = self._personality_param = personality
