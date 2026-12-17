@@ -15,6 +15,10 @@ from openpilot.sunnypilot.system.ble.connect_phone import phone_indicator, read_
 from openpilot.system.ui.lib.application import FontWeight
 from openpilot.system.ui.widgets.icon_widget import IconWidget
 from openpilot.system.ui.widgets.label import UnifiedLabel
+from openpilot.selfdrive.ui.sunnypilot.mici.layouts.onboarding import _install_saleh_logo
+
+# Ensure the designed Saleh Pilot logo asset is in place before loading it
+_install_saleh_logo()
 
 BT_POLL_SECONDS = 1.0
 BT_WAITING_OPACITY = 0.35
@@ -23,11 +27,19 @@ BT_WAITING_OPACITY = 0.35
 class MiciHomeLayoutSP(MiciHomeLayout):
   def __init__(self):
     super().__init__()
-    self._openpilot_label = UnifiedLabel("Saleh Pilot", font_size=88, font_weight=FontWeight.AUDIOWIDE, max_width=480, wrap_text=False)
+    # Designed logo image replaces the text title; empty label keeps version layout below it
+    self._openpilot_label = UnifiedLabel("", font_size=140, font_weight=FontWeight.AUDIOWIDE, max_width=480, wrap_text=False)
+    self._saleh_logo = IconWidget("../../sunnypilot/selfdrive/assets/logo.png", (480, 168))
     self._bluetooth_icon = IconWidget("../../sunnypilot/selfdrive/assets/offroad/icon_bluetooth.png", (40, 40))
     self._bluetooth_icon.set_visible(False)
     self._bt_polled_at = float("-inf")
     self._status_bar_layout.add_widget(self._bluetooth_icon)
+
+  def _render(self, _):
+    super()._render(_)
+    self._saleh_logo.set_position(self.rect.x + 28, self.rect.y - 6)
+    self._saleh_logo.render()
+    self._fade_in(rl.Rectangle(self.rect.x + 28, self.rect.y - 6, 480, 168), self._wake_progress(0.0, 0.8))
 
   def _update_state(self):
     super()._update_state()
