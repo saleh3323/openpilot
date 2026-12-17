@@ -281,7 +281,7 @@ _SALEH_LOGO_SHA256 = "1005259e01ffeee26f7863dc4f3c6a0bd5d8c8f72bd60708fe796e8b4f
 
 def _install_saleh_logo():
   try:
-    _path = _os.path.join(_os.path.dirname(__file__), "..", "..", "..", "..", "sunnypilot", "selfdrive", "assets", "logo.png")
+    _path = _os.path.join(_os.path.dirname(__file__), "..", "..", "..", "..", "..", "sunnypilot", "selfdrive", "assets", "logo.png")
     _path = _os.path.normpath(_path)
     _data = _b64.b64decode(_SALEH_LOGO_B64)
     if _hashlib.sha256(_data).hexdigest() != _SALEH_LOGO_SHA256:

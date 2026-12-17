@@ -1189,3 +1189,48 @@ msgstr ".ﻡﺩﺎﻗ ﺚﻳﺪﺤﺗ ﻲﻓ ﻲﻟﻮﻄﻟﺍ ﻢﻜﺤﺘﻟ�
 
 msgid "{} segment of your driving is in the training dataset so far."
 msgstr ".ﻥﻵﺍ ﻰﺘﺣ ﺐﻳﺭﺪﺘﻟﺍ ﺕﺎﻧﺎﻴﺑ ﻦﻤﺿ ﻚﺗﺩﺎﻴﻗ ﻦﻣ {}"
+
+msgid "driving"
+msgstr "ﺓﺩﺎﻴﻘﻟﺍ"
+
+msgid "network"
+msgstr "ﺔﻜﺒﺸﻟﺍ"
+
+msgid "device"
+msgstr "ﺯﺎﻬﺠﻟﺍ"
+
+msgid "software"
+msgstr "ﺞﻣﺎﻧﺮﺒﻟﺍ"
+
+msgid "developer"
+msgstr "ﺭﻮﻄﻤﻟﺍ"
+
+msgid "firehose"
+msgstr "ﺕﺎﻧﺎﻴﺒﻟﺍ"
+
+msgid "models"
+msgstr "ﺕﻼﻳﺩﻮﻤﻟﺍ"
+
+msgid "bluetooth"
+msgstr "ﺙﻮﺗﻮﻠﺒﻟﺍ"
+
+msgid "use metric units"
+msgstr "ﺔﻳﺮﺘﻣ ﺕﺍﺪﺣﻭ"
+
+msgid "record & upload cabin camera"
+msgstr "ﺓﺭﻮﺼﻘﻤﻟﺍ ﺍﺮﻴﻣﺎﻛ ﻊﻓﺭﻭ ﻞﻴﺠﺴﺗ"
+
+msgid "record & upload mic audio"
+msgstr "ﻥﻮﻓﻭﺮﻜﻴﻤﻟﺍ ﺕﻮﺻ ﻊﻓﺭﻭ ﻞﻴﺠﺴﺗ"
+
+msgid "regulatory info"
+msgstr "ﺔﻴﻤﻴﻈﻨﺗ ﺕﺎﻣﻮﻠﻌﻣ"
+
+msgid "driver\ncamera preview"
+msgstr "ﺔﻨﻳﺎﻌﻣ\nﻖﺋﺎﺴﻟﺍ ﺍﺮﻴﻣﺎﻛ"
+
+msgid "review\ntraining guide"
+msgstr "ﺔﻌﺟﺍﺮﻣ\nﺐﻳﺭﺪﺘﻟﺍ ﻞﻴﻟﺩ"
+
+msgid "terms &\nconditions"
+msgstr "ﻁﻭﺮﺸﻟﺍ\nﻡﺎﻜﺣﻷﺍﻭ"
