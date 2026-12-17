@@ -71,6 +71,10 @@ ASSETS_DIR = files("openpilot.selfdrive").joinpath("assets")
 FONT_DIR = ASSETS_DIR.joinpath("fonts")
 EXTRA_FONT_CHARS = "–‑✓×°§•X⚙✕◀▶✔⌫⇧␣○●↳çêüñ–‑✓×°§•€£¥"
 NOTO_FONTS = {
+  # Saleh Pilot: no Noto Arabic font ships in assets; unifont covers Arabic
+  # presentation forms. Without this entry fallback_font() raises KeyError
+  # for "ar" at UI startup and the device sticks on the comma logo.
+  "ar": "unifont.otf",
   "ja": "NotoSansCJKjp-Regular.otf",
   "ko": "NotoSansCJKkr-Regular.otf",
   "th": "NotoSansThai-Regular.ttf",
