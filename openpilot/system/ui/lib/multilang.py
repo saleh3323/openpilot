@@ -20,7 +20,6 @@ TRANSLATIONS_DIR = UI_DIR.joinpath("translations")
 LANGUAGES_FILE = TRANSLATIONS_DIR.joinpath("languages.json")
 
 FONT_FALLBACK_LANGUAGES = [
-  "ar",
   "th",
   "zh-CHT",
   "zh-CHS",
@@ -30,7 +29,6 @@ FONT_FALLBACK_LANGUAGES = [
 
 # Plural form selectors for supported languages
 PLURAL_SELECTORS = {
-  'ar': lambda n: 0 if n == 1 else 1,
   'en': lambda n: 0 if n == 1 else 1,
   'de': lambda n: 0 if n == 1 else 1,
   'fr': lambda n: 0 if n <= 1 else 1,
@@ -207,12 +205,6 @@ class Multilang:
       lang = str(self._params.get("LanguageSetting")).removeprefix("main_")
       if lang in self.codes:
         self._language = lang
-
-    # Saleh Pilot: mici UI has no language selector and LanguageSetting
-    # defaults to "en", so default to Arabic; missing strings fall back
-    # to English via tr().
-    if self._language == "en" and "ar" in self.codes:
-      self._language = "ar"
 
 
 multilang = Multilang()

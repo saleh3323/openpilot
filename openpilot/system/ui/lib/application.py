@@ -71,10 +71,6 @@ ASSETS_DIR = files("openpilot.selfdrive").joinpath("assets")
 FONT_DIR = ASSETS_DIR.joinpath("fonts")
 EXTRA_FONT_CHARS = "–‑✓×°§•X⚙✕◀▶✔⌫⇧␣○●↳çêüñ–‑✓×°§•€£¥"
 NOTO_FONTS = {
-  # Saleh Pilot: no Noto Arabic font ships in assets; unifont covers Arabic
-  # presentation forms. Without this entry fallback_font() raises KeyError
-  # for "ar" at UI startup and the device sticks on the comma logo.
-  "ar": "unifont.otf",
   "ja": "NotoSansCJKjp-Regular.otf",
   "ko": "NotoSansCJKkr-Regular.otf",
   "th": "NotoSansThai-Regular.ttf",
@@ -109,17 +105,8 @@ class TextAlignmentVertical(IntEnum):
   BOTTOM = 2
 
 
-def font_fallback(font: rl.Font, text: str = "") -> rl.Font:
-  """Use a Noto fallback for languages not covered by Inter.
-
-  Saleh Pilot: for Arabic, only strings that actually contain Arabic
-  characters use the unifont fallback; English/Latin text keeps the
-  normal Inter font instead of rendering thin in unifont.
-  """
-  if multilang.language == "ar":
-    if any("\u0600" <= c <= "\u06ff" or "\ufb50" <= c <= "\ufeff" for c in text):
-      return gui_app.fallback_font()
-    return font
+def font_fallback(font: rl.Font) -> rl.Font:
+  """Use a Noto fallback for languages not covered by Inter."""
   if multilang.requires_font_fallback():
     return gui_app.fallback_font()
   return font
@@ -730,7 +717,7 @@ class GuiApplication(GuiApplicationExt):
     orig_draw_text_ex = vars(rl).setdefault("_orig_draw_text_ex", rl.draw_text_ex)
 
     def _draw_text_ex_scaled(font, text, position, font_size, spacing, tint):
-      font = font_fallback(font, text)
+      font = font_fallback(font)
       return orig_draw_text_ex(font, text, position, font_size * FONT_SCALE, spacing, tint)
 
     vars(rl).update(draw_text_ex=_draw_text_ex_scaled)
